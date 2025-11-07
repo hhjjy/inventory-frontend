@@ -34,8 +34,19 @@ inventory-frontend/
 │   ├── ssl/             # SSL 證書
 │   └── backup/          # 鏡像備份
 ├── Dockerfile           # Docker 構建文件
-└── docker-compose.yml   # Docker Compose 配置
+├── docker-compose.yml   # Docker Compose 配置
+├── EXCEL_FORMAT.md      # Excel 格式說明文檔
+└── README.md            # 專案說明文檔
 ```
+
+## 📋 Excel 格式說明
+
+**使用系統前，請先閱讀 [Excel 格式說明](./EXCEL_FORMAT.md)**
+
+系統需要特定格式的 Excel 文件才能正確匯入資產數據。格式說明文檔包含：
+- 必要欄位列表
+- 數據範例
+- 常見問題解答
 
 ## 快速開始
 

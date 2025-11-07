@@ -26,3 +26,8 @@ node_modules/
 # 環境變量文件
 .env
 .env.local
+
+# Excel 盤點結果文件（包含實際數據，不納入版本控制）
+*.xlsx
+*.xls
+盤點結果_*.xlsx
