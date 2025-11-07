@@ -31,3 +31,8 @@ node_modules/
 *.xlsx
 *.xls
 盤點結果_*.xlsx
+
+# SSL 證書和私鑰（敏感信息，不納入版本控制）
+docker/ssl/*.crt
+docker/ssl/*.key
+*.pem
