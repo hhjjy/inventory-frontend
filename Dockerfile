@@ -7,7 +7,8 @@ COPY 50x.html /usr/share/nginx/html/
 COPY scripts/ /usr/share/nginx/html/scripts/
 COPY libs/ /usr/share/nginx/html/libs/
 
-# 複製 nginx 配置文件
+# 刪除默認配置並複製 nginx 配置文件
+RUN rm -f /etc/nginx/conf.d/default.conf
 COPY docker/nginx/nginx.conf /etc/nginx/nginx.conf
 COPY docker/nginx/nginx-site.conf /etc/nginx/conf.d/nginx.conf
 
