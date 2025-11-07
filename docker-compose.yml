@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  inventory-frontend:
+    build: .
+    container_name: inventory-frontend
+    ports:
+      - "8080:80"    # HTTP 端口映射
+      - "8443:443"   # HTTPS 端口映射
+    restart: unless-stopped
+    volumes:
+      # 可選：掛載本地代碼以便開發時實時更新
+      # - ./index.html:/usr/share/nginx/html/index.html
+      # - ./scripts:/usr/share/nginx/html/scripts
+      # - ./libs:/usr/share/nginx/html/libs
+
+      # nginx 日誌
+      - nginx-logs:/var/log/nginx
+    networks:
+      - inventory-network
+
+volumes:
+  nginx-logs:
+
+networks:
+  inventory-network:
+    driver: bridge

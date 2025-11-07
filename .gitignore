@@ -1,0 +1,28 @@
+# Docker 備份鏡像（太大，不納入版本控制）
+docker/backup/*.tar
+
+# 日誌文件
+*.log
+logs/
+
+# 臨時文件
+*.tmp
+*.swp
+*.swo
+*~
+
+# 系統文件
+.DS_Store
+Thumbs.db
+
+# IDE 配置
+.vscode/
+.idea/
+*.sublime-*
+
+# Node modules (如果將來需要)
+node_modules/
+
+# 環境變量文件
+.env
+.env.local
